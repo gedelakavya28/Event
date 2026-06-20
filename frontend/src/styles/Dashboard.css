@@ -1,0 +1,41 @@
+.dashboard-box {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-box h2 {
+  color: #2c3e50;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.dashboard-box .form-control,
+.dashboard-box .form-select {
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.dashboard-box .form-control:focus,
+.dashboard-box .form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.dashboard-box .btn-primary {
+  background-color: #667eea;
+  border: none;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+}
+
+.dashboard-box .btn-primary:hover {
+  background-color: #5568d3;
+}
+
+.dashboard-box .form-label {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
